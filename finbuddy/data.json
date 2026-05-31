@@ -1,0 +1,159 @@
+{
+  "USER": {
+    "name": "Jin Ting",
+    "initials": "JZ",
+    "age": 25,
+    "city": "Philadelphia"
+  },
+  "HEALTH": {
+    "score": 72,
+    "label": "Good",
+    "delta": "+4 this week"
+  },
+  "WEEKLY_BUDGET": {
+    "spent": 840,
+    "limit": 1000,
+    "note": "Getting close to limit"
+  },
+  "RETIREMENT": {
+    "progress_pct": 8,
+    "target": "$1M",
+    "current": 80000,
+    "monthly": 2000,
+    "retire_age": 60
+  },
+  "VACATION_GOAL": {
+    "saved": 320,
+    "target": 1000
+  },
+  "TRANSACTIONS": [
+    ["Trader Joe's", "Food & Groceries", "Today", -64.2, "🛒", "out"],
+    ["Uber", "Transportation", "Today", -18.5, "🚗", "out"],
+    ["Spotify", "Subscription", "May 25", -12.99, "🎵", "out"],
+    ["Paycheck", "Income", "May 24", 2000.0, "💵", "in"]
+  ],
+  "SPENDING": [
+    ["Food", 280],
+    ["Transport", 160],
+    ["Housing", 320],
+    ["Health", 90],
+    ["Subs", 110]
+  ],
+  "TIP_OF_WEEK": {
+    "title": "50 / 30 / 20 rule",
+    "body": "50% needs, 30% wants, 20% savings. A simple budgeting method that's great for beginners!"
+  },
+  "INSIGHTS": [
+    ["📈", "Food spending up 22%", "You spent more on dining out last week.", "warn"],
+    ["✅", "No new subscriptions", "Recurring costs are stable this month.", "ok"]
+  ],
+  "CATEGORY_OPTIONS": [
+    "Food & Groceries",
+    "Transportation",
+    "Housing & Utilities",
+    "Personal Care & Lifestyle",
+    "Health & Wellness",
+    "Debt & Fixed Cost",
+    "Income",
+    "Subscriptions",
+    "Other"
+  ],
+  "EXTRACTED": [
+    ["May 9", "Whole Foods Market", -47.82, "Food & Groceries"],
+    ["May 8", "Costco", -112.4, ""],
+    ["May 6", "Netflix", -19.99, "Subscriptions"]
+  ],
+  "GOALS": [
+    {
+      "name": "Retirement Fund",
+      "tag": "Long-term",
+      "saved": 80000,
+      "target": 1000000,
+      "due": "Age 60",
+      "icon": "🏦",
+      "accent": "green"
+    },
+    {
+      "name": "Vacation Fund",
+      "tag": "Short-term",
+      "saved": 320,
+      "target": 1000,
+      "due": "Aug 2026",
+      "icon": "✈️",
+      "accent": "green"
+    },
+    {
+      "name": "New Laptop",
+      "tag": "Short-term",
+      "saved": 300,
+      "target": 1200,
+      "due": "Sep 2026",
+      "icon": "💻",
+      "accent": "amber"
+    },
+    {
+      "name": "Pay off card",
+      "tag": "Debt",
+      "saved": 400,
+      "target": 500,
+      "due": "Jun 2026",
+      "icon": "💳",
+      "accent": "red"
+    }
+  ],
+  "REPORTS": {
+    "total_spent": 840,
+    "vs_last": 112,
+    "budget_remaining": 160,
+    "total_income": 2000,
+    "savings_rate": 38
+  },
+  "REPORT_CATEGORIES": [
+    ["Housing & Utilities", 320, "#1f9d57"],
+    ["Food & Groceries", 280, "#34b96e"],
+    ["Transportation", 160, "#f5b73d"],
+    ["Subscriptions", 110, "#5b8def"],
+    ["Health & Wellness", 90, "#ef6b6b"]
+  ],
+  "MONTHLY_TREND": [
+    ["Jan", 720],
+    ["Feb", 810],
+    ["Mar", 690],
+    ["Apr", 728],
+    ["May", 840]
+  ],
+  "LESSONS": [
+    {
+      "icon": "💵",
+      "title": "Budgeting Basics",
+      "level": "Beginner",
+      "mins": 2,
+      "progress": 100,
+      "desc": "Learn the 50/30/20 rule and build a budget that actually sticks to your lifestyle."
+    },
+    {
+      "icon": "📊",
+      "title": "Understanding Credit Scores",
+      "level": "Beginner",
+      "mins": 4,
+      "progress": 40,
+      "desc": "What impacts your credit score and simple habits that move it in the right direction."
+    },
+    {
+      "icon": "💳",
+      "title": "Buy Now Pay Later (BNPL) Risks",
+      "level": "Beginner",
+      "mins": 5,
+      "progress": 0,
+      "desc": "How BNPL services work and the hidden traps that can hurt your finances."
+    },
+    {
+      "icon": "🏦",
+      "title": "What is a 401k?",
+      "level": "Beginner",
+      "mins": 6,
+      "progress": 0,
+      "desc": "A beginner's guide to retirement accounts and why starting early matters."
+    }
+  ]
+}
